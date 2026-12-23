@@ -7,7 +7,8 @@ keywords = ["Vincent Cheng", "about", "UCSD", "Cornell", "Atlas Fellowship", "ma
 +++
 
 Hey, I'm Vincent!
-I was a freshman at UCSD and am a sophomore studying math at Cornell now.
+
+I am on leave from Cornell and working on AI safety at Apollo Research.
 
 I change my mind about things very often, but wanting to learn new things is a constant! I'm especially interested in math, ML, AI safety, Brazilian Jiu-Jitsu, and meeting new people. Message or email me if you want to talk!
 
