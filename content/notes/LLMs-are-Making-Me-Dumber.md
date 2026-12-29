@@ -96,7 +96,7 @@ Thanks to Jason, Femi, Miles, Gemini, GPT-4.5 and more for feedback.
 
 [brAIn drAIn by Erik Hoel](https://www.theintrinsicperspective.com/p/brain-drain)
 
-[Thoughts on Cursor by Me](https://vvvincent.me/thoughts-on-cursor/)
+[Thoughts on Cursor by Me](/thoughts-on-cursor/)
 
 [The Problem with Vibe Coding by Dylan Beattie](https://dylanbeattie.net/2025/04/11/the-problem-with-vibe-coding.html)
 
